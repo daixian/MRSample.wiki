@@ -1,2 +1,1 @@
-交互的VR一体机设备
-![](http://mr.xuexuesoft.com:8010/wiki/MRapper.jpg)
+VR一体机设备，可使用操控笔进行交互。
