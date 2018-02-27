@@ -1,1 +1,1 @@
-*[home](https://github.com/daixian/MRSample/wiki/)
+* [home](https://github.com/daixian/MRSample/wiki/)
