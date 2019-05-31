@@ -21,8 +21,12 @@
   ![2D交互](https://github.com/HappinessBrother/HappinessBrother.github.io/blob/master/Pictures/2D.png?raw=true)
 ![3D交互](https://github.com/HappinessBrother/HappinessBrother.github.io/blob/master/Pictures/3D.png?raw=true)
 
-右键Hierarchy面板，选择UI，选择EventSystem。用于2D的UGUI交互事件监听。
-新建一个空物体，并命名为EventSystem GCSeries，然后添加上GCSeriesInputModule 和 EventSystem组件，用于3D的UGUI交互事件的监听。
+右键Hierarchy面板，选择UI，选择EventSystem。用于鼠标与UGUI交互事件监听。
 
-* 添加自动监测2、3D状态的脚本组件，并实现2、3D状态的切换
+新建一个空物体，并命名为EventSystem GCSeries，然后添加上GCSeriesInputModule 和 EventSystem组件，用于操控笔的UGUI交互事件的监听。
+
+* 鼠标或者操控笔与UGUI交互的切换
+
+新建一个空物体，并命名为SwitchUIEventMode，添加上UIEventModeSwitch脚本组件。通过控制UIEventModeSwitch脚本中的UseEventGCSeries属性，来控制鼠标或者操控笔与UGUI交互的切换。
+
 
