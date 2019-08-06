@@ -12,17 +12,17 @@
 总的来说，一体机的VR软件的开发工作和普通的3D程序相比，就是要根据眼镜的方位数据用3D摄像机模拟人眼的位置，用笔的坐标数据模拟人手的操作。例如，最简单方法来设计一个VR场景，模拟人拿起一个小方块：
 如图1.1,首先在3D场景中设计一块屏幕区域，然后依据眼镜的检测结果放置两个摄像机，将摄像机的渲染结果设置为左右格式的屏幕画面如图1.2。此时，由于屏幕区域和摄像机的相对位置（3D场景中）和VR一体机屏幕与用户的眼镜相对位置（真实世界中）一致，所以用户可以获得对应的沉浸感。
 
-<img src="http://mr.xuexuesoft.com:8010/wiki/baseapi/api1_1.png" alt="图1.1 3d场景" height="400"> 
+<img src="https://github.com/daixian/daixian.github.io/raw/master/assets/images/external/wiki/MRSample/baseapi/api1_1.png" alt="图1.1 3d场景" height="400"> 
 
 图1.1 3d场景
 
-<img src="http://mr.xuexuesoft.com:8010/wiki/baseapi/api1_2.png" alt="图1.2 屏幕渲染画面" height="450">
+<img src="https://github.com/daixian/daixian.github.io/raw/master/assets/images/external/wiki/MRSample/baseapi/api1_2.png" alt="图1.2 屏幕渲染画面" height="450">
 
 图1.2 屏幕渲染画面
 
 如图1.3所示，调用API获得笔尖的位置结果和笔的方向,在3D空间里的相应的位置画上一条射线，则用户会看到仿佛自己的笔尖发射出了一条射线指向屏幕中的物体。
 
-<img src="http://mr.xuexuesoft.com:8010/wiki/baseapi/api1_3.png" alt="图1.3 画上笔操作的射线" height="400">
+<img src="https://github.com/daixian/daixian.github.io/raw/master/assets/images/external/wiki/MRSample/baseapi/api1_3.png" alt="图1.3 画上笔操作的射线" height="400">
 
 图1.3 画上笔操作的射线
 
