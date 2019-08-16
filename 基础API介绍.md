@@ -16,7 +16,7 @@
 
 图1.1 3d场景
 
-<img src="github.com/daixian/InnoPack/raw/master/assets/images/external/wiki/MRSample/baseapi/api1_2.png" alt="图1.2 屏幕渲染画面" height="450">
+<img src="https://github.com/daixian/InnoPack/raw/master/assets/images/external/wiki/MRSample/baseapi/api1_2.png" alt="图1.2 屏幕渲染画面" height="450">
 
 图1.2 屏幕渲染画面
 
